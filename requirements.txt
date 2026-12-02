@@ -1,0 +1,6 @@
+streamlit
+plotly
+icalendar
+recurring-ical-events
+pandas
+numpy
