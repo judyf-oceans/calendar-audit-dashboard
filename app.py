@@ -14,7 +14,7 @@ st.set_page_config(page_title="Calendar & Meeting Load Audit", layout="wide")
 st.sidebar.header("1. Upload Calendars (.ics)")
 uploaded_files = st.sidebar.file_uploader(
     "Upload one or more exported .ics files",
-    type=["ics"],
+    type=["ics","ical"],
     accept_multiple_files=True
 )
 
