@@ -51,7 +51,7 @@ def parse_calendars(files_data, start_dt, end_dt, timezone_str):
     all_records = []
 
     for file_name, raw_bytes in files_data:
-        cal_owner = file_name.replace(".ics", "")
+        cal_owner = file_name.rsplit(".", 1)[0]
         cal = icalendar.Calendar.from_ical(raw_bytes)
         events = recurring_ical_events.of(cal).between(start_dt, end_dt)
 
